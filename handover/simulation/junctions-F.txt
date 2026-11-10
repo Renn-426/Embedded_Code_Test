@@ -1,0 +1,4 @@
+right-only branch    ooo ooo ooo ooo ooo ooo ooo ooo ooo
+left-only branch     ooo ooo ooo ooo ooo ooo ooo ooo ooo
+cross junction       ooo ooo ooo ooo ooo ooo ooo ooo ooo
+45-deg right branch  ooo ooo ooo ooo ooo SSS SSS ooS SSS

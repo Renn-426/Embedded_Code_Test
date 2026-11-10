@@ -1,0 +1,21 @@
+kp=100 kd=60 lost_ms=500   o=ok ~=ok after sweep S=safe stop X=off line
+RIGHT 180-degree turn, radius:  500  300  200  150  120  100   80   60
+  D=40 S=15                 SSS  SSS  SSS  SSS  SSS  SSS  SSS  SSS 
+  D=40 S=25                 ooo  ooo  ooo  SSS  ~~~  ~~~  ~~~  SSS 
+  D=40 S=35                 ooo  ooo  ooo  SSS  SSS  SSS  ~~~  SSS 
+  D=60 S=15                 ooo  SSS  SSS  SSS  SSS  SSS  SSS  SSS 
+  D=60 S=25                 ooo  ooo  ooo  SSS  ~~~  ~~~  ~~~  SSS 
+  D=60 S=35                 ooo  ooo  ooo  SSS  ~~~  ~~~  ~~~  SSS 
+  D=80 S=15                 ooo  SSS  ~o~  ~~~  SSS  S~~  SSS  SSS 
+  D=80 S=25                 ooo  ooo  ooo  ~~~  ~~~  SSS  ~~~  SSS 
+  D=80 S=35                 ooo  ooo  ooo  ~~~  ~~~  SSS  ~~~  SSS 
+LEFT  180-degree turn, radius:  500  300  200  150  120  100   80   60
+  D=40 S=15                 ooo  ooo  ooo  ooo  ooo  ooo  ooo  SSS 
+  D=40 S=25                 ooo  ooo  ooo  ooo  ooo  ooo  ooo  ~~~ 
+  D=40 S=35                 ooo  ooo  ooo  ooo  ooo  ooo  SSS  SS~ 
+  D=60 S=15                 ooo  ooo  ooo  ooo  ooo  ooo  ~oo  SSS 
+  D=60 S=25                 ooo  ooo  ooo  ooo  ooo  ooo  ooo  ~~~ 
+  D=60 S=35                 ooo  ooo  ooo  ooo  ooo  ~~~  ~~~  ~~~ 
+  D=80 S=15                 ooo  ooo  ooo  ooo  ooo  ooo  ~~~  SSS 
+  D=80 S=25                 ooo  ooo  ooo  ooo  ooo  ooo  ~~~  ~~~ 
+  D=80 S=35                 ooo  ooo  ooo  ooo  ooo  ~o~  ~~~  ~~~ 

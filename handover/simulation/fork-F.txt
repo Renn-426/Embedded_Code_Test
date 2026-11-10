@@ -1,0 +1,4 @@
+fork radius 200: ooo ooo ooo ooo ooo ooo ooo ooo ooo
+fork radius 150: ooo ooo ooo ooo ooo ooo ooo ooo ooo
+fork radius 120: ooo ooo ooo ooo ooo ooo ooo ooo ooo
+fork radius 100: ooo ooo ooo ooo ooo ooo ~~~ ~~~ ~~~
